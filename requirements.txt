@@ -1,0 +1,22 @@
+# Core Framework
+streamlit
+
+# Data Handling
+pandas
+
+# Configuration Management
+python-dotenv
+
+# For Phase 4 (we add it now for completeness)
+google-generativeai
+
+PyMuPDF
+
+folium
+streamlit-folium
+plotly
+tabulate
+numpy
+statsmodels
+Pillow
+reportlab
